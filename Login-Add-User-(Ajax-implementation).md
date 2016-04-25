@@ -7,7 +7,7 @@
   If the user's password is wrong they are given the option to 
   click on the forgot password button which sends an email to the Administrator. 
 
-## Using the Add user page(Ajax Implementation)
+## Using the Add user page
 * The Add page can only be accesed by the system administrator.
   The administrator can then add the user's credentials.
   These are then stored into the database, enabling another user to Login.
